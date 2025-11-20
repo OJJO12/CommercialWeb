@@ -1,0 +1,60 @@
+[
+  {
+    "id": "1",
+    "name": "iPhone 15 Pro",
+    "price": 7999,
+    "description": "搭载A17 Pro芯片的专业级智能手机，配备钛金属机身和专业摄像系统。支持USB-C接口，拥有更强大的性能和更长的电池续航。Pro级摄像头系统让你能够拍摄专业级照片和4K视频。",
+    "shortDescription": "专业级智能手机，A17 Pro芯片",
+    "imageUrl": "https://picsum.photos/400/400?random=1",
+    "category": "智能手机",
+    "inStock": true,
+    "specifications": {
+      "屏幕尺寸": "6.1英寸",
+      "存储容量": "128GB",
+      "摄像头": "48MP主摄 + 12MP超广角 + 12MP长焦",
+      "电池续航": "23小时视频播放",
+      "处理器": "A17 Pro芯片",
+      "材质": "钛金属机身",
+      "颜色": "深空黑色"
+    }
+  },
+  {
+    "id": "2",
+    "name": "MacBook Pro 14",
+    "price": 14999,
+    "description": "M3芯片驱动的专业笔记本电脑，适合创意工作者和开发者。配备14.2英寸Liquid Retina XDR显示屏，支持ProMotion技术。强大的性能和出色的电池续航，让你随时随地高效工作。",
+    "shortDescription": "M3芯片专业笔记本，14.2英寸",
+    "imageUrl": "https://picsum.photos/400/400?random=2",
+    "category": "笔记本电脑",
+    "inStock": true,
+    "specifications": {
+      "处理器": "Apple M3芯片",
+      "内存": "16GB统一内存",
+      "存储": "512GB SSD",
+      "屏幕": "14.2英寸 Liquid Retina XDR",
+      "分辨率": "3024 x 1964像素",
+      "续航": "18小时",
+      "重量": "1.55公斤",
+      "颜色": "深空灰色"
+    }
+  },
+  {
+    "id": "3",
+    "name": "AirPods Pro",
+    "price": 1899,
+    "description": "主动降噪无线耳机，提供沉浸式音频体验。搭载H2芯片，降噪效果比上一代提升2倍。支持个性化空间音频，让你享受如临现场的听觉体验。",
+    "shortDescription": "主动降噪无线耳机，H2芯片",
+    "imageUrl": "https://picsum.photos/400/400?random=3",
+    "category": "音频设备",
+    "inStock": true,
+    "specifications": {
+      "降噪": "主动降噪，比上代提升2倍",
+      "芯片": "Apple H2芯片",
+      "续航": "6小时（开启降噪）",
+      "充电盒续航": "30小时总续航",
+      "充电接口": "Lightning充电",
+      "防水等级": "IPX4",
+      "颜色": "白色"
+    }
+  }
+]

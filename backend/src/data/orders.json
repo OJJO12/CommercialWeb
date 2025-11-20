@@ -1,0 +1,234 @@
+[
+  {
+    "id": "order_001",
+    "customerId": "customer_001",
+    "items": [
+      {
+        "productId": "1",
+        "product": {
+          "id": "1",
+          "name": "iPhone 15 Pro",
+          "price": 7999,
+          "description": "搭载A17 Pro芯片的专业级智能手机",
+          "shortDescription": "专业级智能手机，A17 Pro芯片",
+          "imageUrl": "https://picsum.photos/400/400?random=1",
+          "category": "智能手机",
+          "inStock": true,
+          "specifications": {}
+        },
+        "quantity": 1,
+        "subtotal": 7999
+      }
+    ],
+    "total": 7999,
+    "createdAt": "2025-01-15T10:30:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "order_002",
+    "customerId": "customer_002",
+    "items": [
+      {
+        "productId": "3",
+        "product": {
+          "id": "3",
+          "name": "AirPods Pro",
+          "price": 1899,
+          "description": "主动降噪无线耳机",
+          "shortDescription": "主动降噪无线耳机，H2芯片",
+          "imageUrl": "https://picsum.photos/400/400?random=3",
+          "category": "音频设备",
+          "inStock": true,
+          "specifications": {}
+        },
+        "quantity": 2,
+        "subtotal": 3798
+      }
+    ],
+    "total": 3798,
+    "createdAt": "2025-01-14T15:45:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "order_003",
+    "customerId": "customer_001",
+    "items": [
+      {
+        "productId": "2",
+        "product": {
+          "id": "2",
+          "name": "MacBook Pro 14",
+          "price": 14999,
+          "description": "M3芯片驱动的专业笔记本电脑",
+          "shortDescription": "M3芯片专业笔记本，14.2英寸",
+          "imageUrl": "https://picsum.photos/400/400?random=2",
+          "category": "笔记本电脑",
+          "inStock": true,
+          "specifications": {}
+        },
+        "quantity": 1,
+        "subtotal": 14999
+      },
+      {
+        "productId": "3",
+        "product": {
+          "id": "3",
+          "name": "AirPods Pro",
+          "price": 1899,
+          "description": "主动降噪无线耳机",
+          "shortDescription": "主动降噪无线耳机，H2芯片",
+          "imageUrl": "https://picsum.photos/400/400?random=3",
+          "category": "音频设备",
+          "inStock": true,
+          "specifications": {}
+        },
+        "quantity": 1,
+        "subtotal": 1899
+      }
+    ],
+    "total": 16898,
+    "createdAt": "2025-01-13T09:20:00Z",
+    "status": "pending"
+  },
+  {
+    "id": "order_004",
+    "customerId": "customer_003",
+    "items": [
+      {
+        "productId": "1",
+        "product": {
+          "id": "1",
+          "name": "iPhone 15 Pro",
+          "price": 7999,
+          "description": "搭载A17 Pro芯片的专业级智能手机",
+          "shortDescription": "专业级智能手机，A17 Pro芯片",
+          "imageUrl": "https://picsum.photos/400/400?random=1",
+          "category": "智能手机",
+          "inStock": true,
+          "specifications": {}
+        },
+        "quantity": 2,
+        "subtotal": 15998
+      }
+    ],
+    "total": 15998,
+    "createdAt": "2025-01-12T14:20:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "order_005",
+    "customerId": "customer_002",
+    "items": [
+      {
+        "productId": "2",
+        "product": {
+          "id": "2",
+          "name": "MacBook Pro 14",
+          "price": 14999,
+          "description": "M3芯片驱动的专业笔记本电脑",
+          "shortDescription": "M3芯片专业笔记本，14.2英寸",
+          "imageUrl": "https://picsum.photos/400/400?random=2",
+          "category": "笔记本电脑",
+          "inStock": true,
+          "specifications": {}
+        },
+        "quantity": 1,
+        "subtotal": 14999
+      }
+    ],
+    "total": 14999,
+    "createdAt": "2025-01-11T11:15:00Z",
+    "status": "shipped"
+  },
+  {
+    "id": "order_006",
+    "customerId": "customer_004",
+    "items": [
+      {
+        "productId": "3",
+        "product": {
+          "id": "3",
+          "name": "AirPods Pro",
+          "price": 1899,
+          "description": "主动降噪无线耳机",
+          "shortDescription": "主动降噪无线耳机，H2芯片",
+          "imageUrl": "https://picsum.photos/400/400?random=3",
+          "category": "音频设备",
+          "inStock": true,
+          "specifications": {}
+        },
+        "quantity": 1,
+        "subtotal": 1899
+      }
+    ],
+    "total": 1899,
+    "createdAt": "2025-01-10T16:30:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "order_007",
+    "customerId": "customer_005",
+    "items": [
+      {
+        "productId": "1",
+        "product": {
+          "id": "1",
+          "name": "iPhone 15 Pro",
+          "price": 7999,
+          "description": "搭载A17 Pro芯片的专业级智能手机",
+          "shortDescription": "专业级智能手机，A17 Pro芯片",
+          "imageUrl": "https://picsum.photos/400/400?random=1",
+          "category": "智能手机",
+          "inStock": true,
+          "specifications": {}
+        },
+        "quantity": 1,
+        "subtotal": 7999
+      },
+      {
+        "productId": "2",
+        "product": {
+          "id": "2",
+          "name": "MacBook Pro 14",
+          "price": 14999,
+          "description": "M3芯片驱动的专业笔记本电脑",
+          "shortDescription": "M3芯片专业笔记本，14.2英寸",
+          "imageUrl": "https://picsum.photos/400/400?random=2",
+          "category": "笔记本电脑",
+          "inStock": true,
+          "specifications": {}
+        },
+        "quantity": 1,
+        "subtotal": 14999
+      }
+    ],
+    "total": 22998,
+    "createdAt": "2025-01-09T13:45:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "order_008",
+    "customerId": "customer_003",
+    "items": [
+      {
+        "productId": "3",
+        "product": {
+          "id": "3",
+          "name": "AirPods Pro",
+          "price": 1899,
+          "description": "主动降噪无线耳机",
+          "shortDescription": "主动降噪无线耳机，H2芯片",
+          "imageUrl": "https://picsum.photos/400/400?random=3",
+          "category": "音频设备",
+          "inStock": true,
+          "specifications": {}
+        },
+        "quantity": 3,
+        "subtotal": 5697
+      }
+    ],
+    "total": 5697,
+    "createdAt": "2025-01-08T08:20:00Z",
+    "status": "completed"
+  }
+]
